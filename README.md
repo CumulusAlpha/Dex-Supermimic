@@ -25,6 +25,8 @@ The bundled assets cover Wuji Hand 1 and Hand 2 tasks, so installation does not 
 - [Visualization](#visualization)
 - [Pretrained Checkpoint](#pretrained-checkpoint)
 - [Acknowledgments](#acknowledgments)
+- [Citation](#citation)
+- [License](#license)
 
 ## Overview
 
@@ -129,3 +131,47 @@ We thank the authors and contributors of the following repositories:
 1. [InstinctMJ](https://github.com/project-instinct/InstinctMJ) — the foundation of this repository and its mjlab-based simulation framework.
 2. [Wuji MJLab](https://github.com/wuji-technology/wuji-mjlab) — the Wuji hand cube-reorientation and pen-spin task implementations.
 3. [supermimic_vibed](https://github.com/zita-ch/supermimic_vibed) — the SuperMimic reproduction.
+
+## Citation
+
+If you find this repo useful, consider citing:
+
+1. **Dex-Supermimic**
+
+   ```bibtex
+   @misc{wu2026dexsupermimic,
+     title        = {{Dex-Supermimic}: Reproduction of {SuperMimic} for Dexterous Hand Manipulation Tasks},
+     author       = {Wu, Xuanye},
+     howpublished = {\url{https://github.com/CumulusAlpha/Dex-Supermimic}},
+     year         = {2026}
+   }
+   ```
+
+2. **SuperMimic**
+
+   ```bibtex
+   @inproceedings{liao2026supermimic,
+     title     = {{SuperMimic}: Scaling Humanoid Whole-Body Control
+                  with One Differentiable World Model},
+     author    = {Liao, Qiayuan and Shao, Yiyang and Long, Junfeng and
+                  Zakka, Kevin and Horowitz, Roberto and Abbeel, Pieter and
+                  Sreenath, Koushil},
+     booktitle = {Conference on Robot Learning (CoRL)},
+     year      = {2026}
+   }
+   ```
+
+3. **Wuji-MJLab**
+
+   ```bibtex
+   @software{wuji2026mjlab,
+     title  = {Wuji-MJLab: RL Training for Wuji Hand Dexterous Manipulation},
+     author = {{Wuji Technology}},
+     year   = {2026},
+     url    = {https://github.com/wuji-technology/wuji-mjlab}
+   }
+   ```
+
+## License
+
+This project is licensed under the [Apache License, Version 2.0](LICENSE).
